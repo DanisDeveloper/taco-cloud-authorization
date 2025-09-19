@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: taco-cloud-authorization
+
+  datasource:
+    generate-unique-name: false
+    name: tacocloud
+
+server:
+  port: 9000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.web: DEBUG
+    org.springframework.security.oauth2: DEBUG
